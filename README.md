@@ -1,7 +1,7 @@
  EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
 
  AIM:
-To create orthographic view of given 3D model
+To create orthographic view of given 3D model 
 
  REQUIREMENTS: 
 1. Autodesk fusion 360
